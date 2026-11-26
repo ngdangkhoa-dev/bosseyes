@@ -33,13 +33,13 @@ If the AI changed something it shouldn't have, BossEye catches it before the bos
 ## Install
 
 ```bash
-pip install git+https://github.com/7mg5hkpn7y-art/bosseyes.git
+pip install git+https://github.com/ngdangkhoa-dev/bosseyes.git
 ```
 
 Or from a local clone:
 
 ```bash
-git clone https://github.com/7mg5hkpn7y-art/bosseyes.git
+git clone https://github.com/ngdangkhoa-dev/bosseyes.git
 cd bosseye
 pip install .
 ```
@@ -121,7 +121,7 @@ A pixel counts as *changed* when any RGB channel differs by more than 16/255. Sc
 ```yaml
 - name: Visual acceptance gate
   run: |
-    pip install git+https://github.com/7mg5hkpn7y-art/bosseyes.git
+    pip install git+https://github.com/ngdangkhoa-dev/bosseyes.git
     bosseye check   # fails the job if any screenshot drifted
 ```
 
