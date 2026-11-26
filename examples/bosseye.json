@@ -1,0 +1,1 @@
+{"shots":[{"capture_command":"python3 render_app.py","mask_regions":[],"name":"workshop-screen","reference":"refs/workshop-screen.png","tolerance":0.005}]}
