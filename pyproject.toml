@@ -22,7 +22,7 @@ dependencies = [
 bosseye = "bosseye.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/7mg5hkpn7y-art/bosseyes"
+Homepage = "https://github.com/ngdangkhoa-dev/bosseyes"
 
 [tool.setuptools]
 packages = ["bosseye"]
