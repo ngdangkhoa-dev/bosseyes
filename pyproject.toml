@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bosseye"
+version = "0.1.0"
+description = "BossEye — a visual acceptance gate for vibe coding. Your AI doesn't get to say 'done' until the screenshots prove it."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Nguyen Dang Khoa (Kdev / K-tech)" }
+]
+keywords = ["screenshot", "visual-regression", "testing", "ci", "ai-agents", "vibe-coding"]
+requires-python = ">=3.9"
+dependencies = [
+    "Pillow>=9.0",
+    "numpy>=1.21",
+]
+
+[project.scripts]
+bosseye = "bosseye.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/7mg5hkpn7y-art/bosseyes"
+
+[tool.setuptools]
+packages = ["bosseye"]
